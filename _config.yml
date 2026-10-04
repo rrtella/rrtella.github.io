@@ -25,8 +25,8 @@ author:
   avatar           : "raja.jpg"
   name             : "Tella Rajashekhar Reddy"
   pronouns         : # example: "she/her"  
-  bio              : "Pre-Doc Fellow@Microsoft Research India."
-  location         : "Bengaluru, India"
+  bio              : "PhD Student @ Harvard University"
+  location         : "Cambridge, MA"
   employer         : # Uname
   uri              : # URL
   email            : "tella.rajashekhar@gmail.com" 
@@ -47,7 +47,7 @@ author:
   bitbucket        : # Username - Update with your username on the site
   codepen          : # Username
   dribbble         : # Username
-  github           : "rrtella"
+  github           : "mr-rajashekhar"
   kaggle           : # Username  
   stackoverflow    : # User number or user number and name (i.e., use "1" or "1/jeff-atwood")    
 

@@ -30,29 +30,13 @@ Rohan Gandhi, Debopam Bhattacherjee, **Tella Rajashekhar Reddy**<br>
 
 ---
 
-## Preprints
-
-### AI Greenferencing: Routing AI Inferencing to Green Modular Data Centers with Heron  
-**Tella Rajashekhar Reddy**, Palak, Rohan Gandhi, Anjaly Parayil, Chaojie Zhang, Mike Shepperd, Liangcheng Yu, Jayashree Mohan, Srinivasan Iyengar, Shivkumar Kalyanaraman, Debopam Bhattacherjee  
-*Arxiv* | <a href="https://arxiv.org/pdf/2505.09989" target="_blank"><i class="fas fa-file-pdf pdf-icon"></i></a>
-<!-- | <a href="https://arxiv.org/pdf/2505.09989" target="_blank"><i class="fas fa-file-pdf pdf-icon"></i></a> -->
-
-### Improving training time and GPU utilization in geo-distributed language model training 
-Palak, **Tella Rajashekhar Reddy**, Bhaskar Kataria, Rohan Gandhi, Karan Tandon, Debopam Bhattacherjee, Venkat N Padmanabhan <br>
-*Arxiv* | <a href="https://arxiv.org/pdf/2411.14458" target="_blank"><i class="fas fa-file-pdf pdf-icon"></i></a>
-<!-- | <a href="https://arxiv.org/pdf/2505.09989" target="_blank"><i class="fas fa-file-pdf pdf-icon"></i></a> -->
-
----
-
-## Journals
-
-### FPGA implementation of an Image Classifier Using Pipelined FFT Architecture
-Shafiqul Hai, **Tella Rajashekhar Reddy**  
-*IEEE Embedded Systems Letters, 2024* | <a href="https://rrtella.github.io/files/FPGA_Implementation_of_an_Image_Classifier_Using_Pipelined_FFT_Architecture.pdf" target="_blank"><i class="fas fa-file-pdf pdf-icon"></i></a>
-
----
 ## Conferences
 
+### XWind: A Cross-site Router for Large Language Model Inference Serving at Renewable Energy Farms
+**Tella Rajashekhar Reddy**, Atharva Deshmukh, Liangcheng Yu, Chaojie Zhang, Mike Shepperd, Rohan Gandhi, Anjaly Parayil, Srinivasan Iyengar, Ajay Manchepalli, Debopam Bhattacherjee<br>
+*SoCC 2026* | <a href="https://arxiv.org/abs/2605.23348v3" target="_blank"><i class="fas fa-file-pdf pdf-icon"></i></a>
+
+---
 ### BeLLMan: Controlling LLM Congestion 
 **Tella Rajashekhar Reddy**, Atharva Deshmukh, Karan Tandon, Rohan Gandhi, Anjaly Parayil, Debopam Bhattacherjee<br>
 *FAISYS 2025* | <a href="https://arxiv.org/pdf/2510.15330" target="_blank"><i class="fas fa-file-pdf pdf-icon"></i></a>
@@ -96,6 +80,28 @@ Venkateswarlu Gudepu, Bhargav Chirumamilla, **Tella Rajashekhar Reddy**, Abhishe
 ### Experience: Implementation of edge-cloud for autonomous navigation applications 
 Yuvraj Chowdary Makkena, **Tella Rajashekhar Reddy**, Nisarg Parekh, Prem Kumar Saraf, Hershita Shukla, Akhila Matathammal, Sarat Chandra Sai Danda, Praveen Chandrahas, Akshay Ramesh Jadhav, Praveen Tammana, Koteswararao Kondepu, Rajalakshmi Pachamuthu<br>
 *COMSNETS 2023* | <a href="https://rrtella.github.io/files/COMSNETS_EXPERIENCE_PAPER_2023.pdf" target="_blank"><i class="fas fa-file-pdf pdf-icon"></i></a>
+
+---
+
+## Journals
+
+### FPGA implementation of an Image Classifier Using Pipelined FFT Architecture
+Shafiqul Hai, **Tella Rajashekhar Reddy**  
+*IEEE Embedded Systems Letters, 2024* | <a href="https://rrtella.github.io/files/FPGA_Implementation_of_an_Image_Classifier_Using_Pipelined_FFT_Architecture.pdf" target="_blank"><i class="fas fa-file-pdf pdf-icon"></i></a>
+
+---
+
+## Preprints
+
+### AI Greenferencing: Routing AI Inferencing to Green Modular Data Centers with Heron  
+**Tella Rajashekhar Reddy**, Palak, Rohan Gandhi, Anjaly Parayil, Chaojie Zhang, Mike Shepperd, Liangcheng Yu, Jayashree Mohan, Srinivasan Iyengar, Shivkumar Kalyanaraman, Debopam Bhattacherjee  
+*Arxiv* | <a href="https://arxiv.org/pdf/2505.09989" target="_blank"><i class="fas fa-file-pdf pdf-icon"></i></a>
+<!-- | <a href="https://arxiv.org/pdf/2505.09989" target="_blank"><i class="fas fa-file-pdf pdf-icon"></i></a> -->
+
+### Improving training time and GPU utilization in geo-distributed language model training 
+Palak, **Tella Rajashekhar Reddy**, Bhaskar Kataria, Rohan Gandhi, Karan Tandon, Debopam Bhattacherjee, Venkat N Padmanabhan <br>
+*Arxiv* | <a href="https://arxiv.org/pdf/2411.14458" target="_blank"><i class="fas fa-file-pdf pdf-icon"></i></a>
+<!-- | <a href="https://arxiv.org/pdf/2505.09989" target="_blank"><i class="fas fa-file-pdf pdf-icon"></i></a> -->
 
 ---
 
